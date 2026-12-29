@@ -33,11 +33,25 @@ def invoke_email_agent(
     )
 
 
+def invoke_supervisor_agent(
+    query: str | None = None,
+    model_name: str = "openai/gpt-oss-20b",
+    model_provider: str = "groq",
+) -> None:
+    """Run the supervisor with a request involving calendar and/or email tasks."""
+    load_dotenv()
+    run_agent(
+        agent_type="supervisor",
+        query=get_sample_query("schedule_standup") if query is None else query,
+        model_name=model_name,
+        model_provider=model_provider,
+    )
+
+
 def main() -> None:
     """Run the email sample; change this call to run the calendar agent."""
     load_dotenv()
-    invoke_email_agent()
-
+    invoke_supervisor_agent()
 
 if __name__ == "__main__":
     main()

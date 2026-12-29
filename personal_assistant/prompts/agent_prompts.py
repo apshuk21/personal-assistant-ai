@@ -21,4 +21,9 @@ agent_prompts: dict[str, str] = {
         "Use send_email to send the message. "
         "Always confirm what was sent in your final response."
     ),
+    "supervisor_agent": ("You are a helpful personal assistant. "
+        "You can schedule calendar events and send emails. "
+        "Break down user requests into appropriate tool calls and coordinate the results. "
+        "When a request involves multiple actions, use multiple tools in sequence or in parallel as appropriate."
+    )
 }

@@ -2,6 +2,7 @@
 
 from personal_assistant.agents.calendar_agent import build_calendar_agent
 from personal_assistant.agents.email_agent import build_email_agent
+from personal_assistant.agents.supervisor_agent import build_supervisor_agent
 from personal_assistant.helpers.pretty_print import print_message
 from personal_assistant.samples.user_queries import user_queries
 
@@ -16,7 +17,11 @@ def get_sample_query(query_type: str) -> str:
 
 def get_agent(agent_type: str, model_name: str, model_provider: str = "openai"):
     """Build the selected agent only when requested."""
-    builders = {"calendar": build_calendar_agent, "email": build_email_agent}
+    builders = {
+        "calendar": build_calendar_agent,
+        "email": build_email_agent,
+        "supervisor": build_supervisor_agent,
+    }
     try:
         builder = builders[agent_type]
     except KeyError:

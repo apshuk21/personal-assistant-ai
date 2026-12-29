@@ -6,4 +6,10 @@ user_queries = {
         "Check availability first."
     ),
     "send_email": "Send the design team a reminder about reviewing the new mockups by EOD today.",
+    "schedule_standup": "Schedule a team standup for tomorrow at 9am.",
+    "schedule_meeting_and_email": (
+        "Check availability and schedule a team meeting next Tuesday from 2pm to 3pm "
+        "Asia/Kolkata with alice@example.com and bob@example.com. "
+        "If scheduling succeeds, email both attendees the confirmed meeting details."
+    ),
 }
