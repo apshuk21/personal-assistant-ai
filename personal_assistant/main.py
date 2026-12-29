@@ -42,7 +42,7 @@ def invoke_supervisor_agent(
     load_dotenv()
     run_agent(
         agent_type="supervisor",
-        query=get_sample_query("schedule_standup") if query is None else query,
+        query=get_sample_query("schedule_design_meeting_and_email") if query is None else query,
         model_name=model_name,
         model_provider=model_provider,
     )

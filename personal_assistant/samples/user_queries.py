@@ -12,4 +12,8 @@ user_queries = {
         "Asia/Kolkata with alice@example.com and bob@example.com. "
         "If scheduling succeeds, email both attendees the confirmed meeting details."
     ),
+    "schedule_design_meeting_and_email": (
+        "Schedule a meeting with the design team next Tuesday at 2pm for 1 hour, "
+        "and send them an email reminder about reviewing the new mockups."
+    )
 }
