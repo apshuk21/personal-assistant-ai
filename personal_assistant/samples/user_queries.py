@@ -4,5 +4,6 @@ user_queries = {
         "Schedule a team meeting next Tuesday from 2pm to 3pm "
         "Asia/Kolkata with alice@example.com and bob@example.com. "
         "Check availability first."
-    )
+    ),
+    "send_email": "Send the design team a reminder about reviewing the new mockups by EOD today.",
 }
